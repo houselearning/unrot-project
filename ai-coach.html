@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI Coach | Un‑Rot Project</title>
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/ai.css" />
+</head>
+<body>
+
+  <header class="nav">
+    <h2>AI Coach</h2>
+    <a href="#" id="logoutBtn">Sign Out</a>
+  </header>
+
+  <section class="section">
+    <h1>Talk to Your AI Coach</h1>
+
+    <div id="chatBox"></div>
+
+    <div class="chat-input">
+      <input id="userInput" placeholder="Ask the coach anything..." />
+      <button id="sendBtn">Send</button>
+    </div>
+  </section>
+
+  <!-- WebLLM CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/webllm"></script>
+
+  <script src="js/firebase-init.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/ai-coach.js"></script>
+</body>
+</html>
