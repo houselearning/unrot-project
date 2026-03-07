@@ -1,24 +1,49 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+  <meta charset="UTF-8" />
   <title>Sign Up | Un‑Rot Project</title>
+  <link rel="stylesheet" href="css/global.css" />
   <link rel="stylesheet" href="css/auth.css" />
 </head>
 <body>
 
   <div class="auth-container">
-    <h1>Create Account</h1>
+    <h1>Create Your Account</h1>
 
     <form id="signupForm">
-      <input type="email" id="email" placeholder="Email" required />
-      <input type="password" id="password" placeholder="Password" required />
-      <button class="btn">Sign Up</button>
+      <input 
+        type="email" 
+        id="email" 
+        placeholder="Email" 
+        required 
+        autocomplete="email"
+      />
+
+      <input 
+        type="password" 
+        id="password" 
+        placeholder="Password" 
+        required 
+        autocomplete="new-password"
+      />
+
+      <button class="btn" type="submit">Sign Up</button>
     </form>
 
     <p>Already have an account? <a href="login.html">Login</a></p>
   </div>
 
+  <!-- Firebase SDKs -->
+  <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-firestore-compat.js"></script>
+
+  <!-- Your Firebase init -->
   <script src="js/firebase-init.js"></script>
+
+  <!-- Auth logic -->
   <script src="js/auth.js"></script>
+
 </body>
 </html>
