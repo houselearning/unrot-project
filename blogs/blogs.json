@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "The Brainrot Epidemic: How Algorithms Hijack the Mind",
+    "description": "Why Gen Alpha’s attention is collapsing — and what we can do about it.",
+    "file": "blog1.html"
+  },
+  {
+    "id": 2,
+    "title": "Why Deep Work Is the New Superpower",
+    "description": "In a distracted world, focus is the ultimate competitive advantage.",
+    "file": "blog2.html"
+  },
+  {
+    "id": 3,
+    "title": "The Science of Dopamine Detoxing",
+    "description": "Why your brain feels fried — and how to reset it.",
+    "file": "blog3.html"
+  },
+  {
+    "id": 4,
+    "title": "How Gen Alpha Lost Its Attention Span",
+    "description": "The first generation raised entirely inside the algorithm.",
+    "file": "blog4.html"
+  },
+  {
+    "id": 5,
+    "title": "The Touch Grass Protocol Explained",
+    "description": "Why the real world is the antidote to digital overstimulation.",
+    "file": "blog5.html"
+  },
+  {
+    "id": 6,
+    "title": "Digital Derealization: When Reality Feels Fake",
+    "description": "Why the real world feels low‑resolution after too much screen time.",
+    "file": "blog6.html"
+  },
+  {
+    "id": 7,
+    "title": "Rebuilding Focus Through Cognitive De‑Fragmentation",
+    "description": "How to repair the attention system the internet broke.",
+    "file": "blog7.html"
+  },
+  {
+    "id": 8,
+    "title": "The Analogue Advantage in the 2026 Job Market",
+    "description": "Why being offline‑capable is now a competitive edge.",
+    "file": "blog8.html"
+  },
+  {
+    "id": 9,
+    "title": "How Parents Can Reverse Brainrot at Home",
+    "description": "Simple, science‑backed strategies families can use today.",
+    "file": "blog9.html"
+  },
+  {
+    "id": 10,
+    "title": "The Future of Human‑Centered Learning",
+    "description": "Why the next era of education must prioritize humanity over algorithms.",
+    "file": "blog10.html"
+  }
+]
