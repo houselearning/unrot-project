@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dashboard | Un‑Rot Project</title>
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+</head>
+<body>
+
+  <header class="nav">
+    <h2>Dashboard</h2>
+    <a href="#" id="logoutBtn">Sign Out</a>
+  </header>
+
+  <section class="section">
+    <h1>Your Focus Dashboard</h1>
+
+    <div class="stats">
+      <div class="stat">
+        <h3>Un‑Rot Score</h3>
+        <p id="score">0</p>
+      </div>
+      <div class="stat">
+        <h3>Daily Streak</h3>
+        <p id="streak">0 days</p>
+      </div>
+      <div class="stat">
+        <h3>Deep Work Minutes</h3>
+        <p id="minutes">0</p>
+      </div>
+    </div>
+
+    <a href="goals.html" class="btn">View Goals</a>
+    <a href="ai-coach.html" class="btn">Talk to AI Coach</a>
+  </section>
+
+  <script src="js/firebase-init.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
